@@ -7,6 +7,7 @@ slug: "news"
 
 1. December: The paper “Online RUL prediction for monotone degradation systems with sensor degradation via recursive estimation” was accepted by **Reliability Engineering and System Safety**.
 1. November: The paper “Multi-phase degradation modeling: A review of model structures, statistical inference, and decision support” was accepted by **Statistical Theory and Related Fields**.
+1. November: M.S. students Yihang Miu, Jiahui Fu, Ziqi Chen, Jiahui Liu, and teammates won a **second prize** in the “Jiebang Guashuai” special track of the 15th “Challenge Cup” China College Student Entrepreneurship Plan Competition.
 1. November: M.S. students Lijia Liu and Junjie Zhang won a **second prize at the national finals** of the 5th China Graduate Financial Technology Innovation Competition.
 1. October: Ph.D. student Hong Yin was selected for the 2026 CAST Young Science and Technology Talent Cultivation Program (Doctoral Track).
 1. October: M.S. students Zhen Chen, Lijia Liu, and Juan Wang received National Scholarships.
